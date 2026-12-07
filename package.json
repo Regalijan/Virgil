@@ -28,7 +28,7 @@
     "discord.js": "^14.28.1",
     "dotenv": "^18.0.10",
     "ioredis": "^6.1.0",
-    "mongodb": "^7.9.1",
+    "mongodb": "^7.10.0",
     "sodium-native": "^5.2.1"
   },
   "devDependencies": {
